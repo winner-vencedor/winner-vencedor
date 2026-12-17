@@ -111,7 +111,7 @@
 </p>
 
 <p>
-  <a href="REPOSITORY_URL">Repository ↗</a>
+  <a href="https://github.com/winner-vencedor/Hospital-Geral">Repository ↗</a>
 </p>
 
 <br/>
@@ -136,7 +136,7 @@
 ## 📫 Contacto
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/Winner Wr">
+  <a href="https://www.linkedin.com/in/winner-wr-687289453">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:Winnerwr6@gmail.com">
