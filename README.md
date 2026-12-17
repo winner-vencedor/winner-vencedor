@@ -1,16 +1,32 @@
-##  👋 Hello,I´m João Cláudio Nsingi
+# Olá, sou João Cláudio Nsingi 👋
 
-<!--
-**winner-vencedor/winner-vencedor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de software interessado em criar soluções úteis, organizadas e fáceis de usar.
 
-Here are some ideas to get you started:
+Atualmente, trabalho principalmente com aplicações web e sistemas de gestão para contextos educacionais e de serviços.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos em destaque
+
+- **[Vila-Kiaxi](https://github.com/winner-vencedor/Vila-Kiaxi)** — Plataforma de agendamento de jogos.
+- **[Hospital-Geral](https://github.com/winner-vencedor/Hospital-Geral)** — Sistema de agendamento de consultas para um hospital.
+- **[Gestor de Notas](https://github.com/winner-vencedor/gestor_de_notas)** — Aplicação para gerir notas, organizar estudos e acompanhar a vida académica dos alunos.
+
+## 🛠️ Tecnologias
+
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+
+## 📊 Estatísticas do GitHub
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=winner-vencedor&show_icons=true&theme=transparent)
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=winner-vencedor&layout=compact&theme=transparent)
+
+## 📫 Contacto
+
+Adicione aqui o seu LinkedIn, email ou outra forma de contacto profissional.
+
+---
+
+Obrigado pela visita ao meu perfil! ⭐
