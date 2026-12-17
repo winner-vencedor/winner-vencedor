@@ -93,7 +93,7 @@
 </p>
 
 <p>
-  <a href="REPOSITORY_URL">Repository ↗</a>
+  <a href="https://github.com/winner-vencedor/Vila-Kiaxi">Repository ↗</a>
 </p>
 
 <hr />
