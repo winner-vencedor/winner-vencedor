@@ -3,6 +3,9 @@
   <strong>Full Stack Developer | Exploring Software Engineering & Modern Technologies</strong>
 </p>
 
+<br/>
+<br/>
+
 
  ### 👨‍💻 About Me
  
@@ -19,12 +22,9 @@
   I value <strong>continuous learning, clean code, problem-solving, and persistence</strong>. My goal is to grow as a software engineer while building reliable, scalable, and meaningful applications.
 </p>
 
+<br/>
+<br/>
 
-## 🚀 Projetos em destaque
-
-- **[Vila-Kiaxi](https://github.com/winner-vencedor/Vila-Kiaxi)** — Plataforma de agendamento de jogos.
-- **[Hospital-Geral](https://github.com/winner-vencedor/Hospital-Geral)** — Sistema de agendamento de consultas para um hospital.
-- **[Gestor de Notas](https://github.com/winner-vencedor/gestor_de_notas)** — Aplicação para gerir notas, organizar estudos e acompanhar a vida académica dos alunos.
 
 
 ## 🛠️ Technologies & Tools
@@ -36,6 +36,8 @@
        alt="JavaScript, TypeScript and Java" />
 </p>
 
+<br/>
+
 <h3>Frontend Development</h3>
 
 <p align="left">
@@ -43,6 +45,7 @@
        alt="Frontend technologies" />
 </p>
 
+<br/>
 
 
 <h3 align="left">Backend Development</h3>
@@ -50,7 +53,9 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Node.js, Express and Spring Boot" />
   <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
-</p
+</p>
+
+<br/>
 
   <h3 align="left">Database & ORM</h3>
 
@@ -59,6 +64,7 @@
   <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
 </p>
 
+<br/>
 
 
 <h3 align="left">DevOps & Tools</h3>
@@ -68,16 +74,78 @@
        alt="Docker, Git, GitHub and Postman" />
 </p>
 
+<br/>
+<br/>
 
-## 📊 Estatísticas do GitHub
+## 🚀 Featured Projects
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=winner-vencedor&show_icons=true&theme=transparent)
+<h3>⚽ FutVila-Kiaxi</h3>
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=winner-vencedor&layout=compact&theme=transparent)
+<br>
+
+<p>
+  A football team management platform for organizing matches,
+  scheduling games, managing players and confirming attendance.
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,ts,nodejs,postgres,docker" />
+</p>
+
+<p>
+  <a href="REPOSITORY_URL">Repository ↗</a>
+</p>
+
+<hr />
+
+<h3>🏥 Hospital Geral de Luanda</h3>
+<br/>
+
+<p>
+  A smart appointment scheduling and queue management system
+  designed to improve outpatient services and patient flow.
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" />
+</p>
+
+<p>
+  <a href="REPOSITORY_URL">Repository ↗</a>
+</p>
+
+<br/>
+<br/>
+
+
+
+
+
+<h2 align="start">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Winner-Vencedor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Winner-Vencedor&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+
 
 ## 📫 Contacto
 
-Adicione aqui o seu LinkedIn, email ou outra forma de contacto profissional.
+<p align="center">
+  <a href="https://www.linkedin.com/in/Winner Wr">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:Winnerwr6@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
+  <a href="https://github.com/Winner-Vencedor">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
